@@ -1,0 +1,16 @@
+paths:
+  dataset_root: data/raw/extracted/dataset/statement_1
+  processed: data/processed
+  reports: reports
+  temp: data/temp
+
+duckdb:
+  memory_limit: "2GB"
+  threads: 4
+
+dataset:
+  target: "Int-kWh-I"
+  meter_column: "METER_CODE"
+  timestamp_column: "INTERVAL_END_TIME"
+  interval_minutes: 15
+  timezone: "Asia/Kolkata"

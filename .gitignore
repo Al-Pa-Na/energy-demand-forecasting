@@ -1,0 +1,38 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Datasets
+data/
+*.parquet
+*.csv
+*.xlsx
+*.zip
+
+# Generated reports and trained models
+reports/
+models/
+*.pkl
+*.joblib
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing cache
+.pytest_cache/
+
+# Credentials
+.env
+
+# VS Code settings
+.vscode/
+
+# Temporary database files
+*.duckdb
+*.duckdb.wal
