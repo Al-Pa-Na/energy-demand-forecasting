@@ -36,3 +36,33 @@ models/
 # Temporary database files
 *.duckdb
 *.duckdb.wal
+# Private challenge datasets and generated artifacts
+!/data/
+/data/*
+!/data/README.md
+/outputs/
+/reports/
+/models/
+
+# Dataset archives and generated data files
+*.zip
+*.parquet
+*.csv
+*.xlsx
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Temporary and confidential files
+*.tmp
+*.log
+*.duckdb
+.env
+.env.*
+!.env.example
+
