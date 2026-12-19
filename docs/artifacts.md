@@ -13,3 +13,9 @@ Shared report directories preserve dependencies between modules.
 
 Generated artifacts remain local unless their distribution
 is explicitly permitted.
+
+<!-- supplementary-stage1-start -->
+## Supplementary Stage 1 update
+
+Supplementary artifacts include configs/data_contract.yaml, pipeline readiness reports, July diagnostics, profile reliability, clustering, cold-start, event evidence and operational metrics. The corrected October candidate is outputs/forecasting/baselines/october_baseline_candidate_corrected.parquet.
+<!-- supplementary-stage1-end -->

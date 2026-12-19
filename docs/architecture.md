@@ -22,3 +22,9 @@
 - Physical consistency assessment
 - Explicit missing-data handling
 - Separation of private data and source code
+
+<!-- supplementary-stage1-start -->
+## Supplementary Stage 1 update
+
+Supplementary modules extend data processing, statistical analysis, electrical analysis, external data and grid operations. The corrected benchmark is maintained separately from legacy predictions.
+<!-- supplementary-stage1-end -->

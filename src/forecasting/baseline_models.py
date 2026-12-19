@@ -211,7 +211,7 @@ def load_globals(con, hist_sql, cutoff):
     t = "CAST(INTERVAL_END_TIME AS TIMESTAMP) - INTERVAL '15 minutes'"
     leaf = con.execute(f"""
          SELECT circle, division, substation,
-           CAST(date_part('hour', {t})*4 + date_part('minute', {t})/4 AS INTEGER) AS slot,
+           CAST(date_part('hour', {t})*4 + date_part('minute', {t})/15 AS INTEGER) AS slot,
            SUM(CAST("{TARGET}" AS DOUBLE)) AS s, COUNT(*) AS n
          FROM {hist_sql}
          WHERE {t} >= {stamp(START)} AND {t} < {stamp(cutoff)}

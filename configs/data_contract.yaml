@@ -1,0 +1,103 @@
+target: Int-kWh-I
+target_scale: original recorded scale; no multiplying-factor transformation
+key:
+- METER_CODE
+- INTERVAL_END_TIME
+interval_start: INTERVAL_START_TIME
+interval_minutes: 15
+timezone: naive local IST
+forecast_origin: '2026-10-01 00:00:00'
+future_actual_telemetry: forbidden
+allowed_test_columns:
+- INTERVAL_END_TIME
+- INTERVAL_START_TIME
+- METER_CODE
+- circle
+- division
+- feeder_mask_id
+- multiplying_factor
+- substation
+required_history_columns:
+- CSQ
+- IB
+- INTERVAL_END_TIME
+- INTERVAL_START_TIME
+- IR
+- IY
+- Int-kVAh-E
+- Int-kVAh-I
+- Int-kVArh-Q1
+- Int-kVArh-Q2
+- Int-kVArh-Q3
+- Int-kVArh-Q4
+- Int-kWh-E
+- Int-kWh-I
+- METER_CODE
+- THD-IB
+- THD-IR
+- THD-IY
+- THD-VB
+- THD-VR
+- THD-VY
+- TermTemp
+- VB
+- VR
+- VY
+- circle
+- division
+- feeder_mask_id
+- multiplying_factor
+- substation
+boundary_policy: Exclude pre-period boundary rows from modelling; allow 1,185 stored
+  or zero if already removed
+expected_model_rows:
+  train: 34992640
+  val: 6256488
+  all_history: 41249128
+  test: 3771493
+expected_feeders:
+  train: 1392
+  val: 1375
+  test: 1387
+  cold_start_test: 7
+missing_intervals: Do not equate to observed zero demand
+data_use: Private challenge data. Do not publish datasets, identifiers or data-bearing
+  artifacts.
+processed_root: data\processed\load_survey
+split_file_counts:
+  train: 11
+  val: 2
+  test: 1
+column_types:
+  METER_CODE: VARCHAR
+  INTERVAL_END_TIME: TIMESTAMP
+  CSQ: DOUBLE
+  IB: DOUBLE
+  IR: DOUBLE
+  IY: DOUBLE
+  Int-kVAh-E: DOUBLE
+  Int-kVAh-I: DOUBLE
+  Int-kVArh-Q1: DOUBLE
+  Int-kVArh-Q2: DOUBLE
+  Int-kVArh-Q3: DOUBLE
+  Int-kVArh-Q4: DOUBLE
+  Int-kWh-E: DOUBLE
+  Int-kWh-I: DOUBLE
+  THD-IB: DOUBLE
+  THD-IR: DOUBLE
+  THD-IY: DOUBLE
+  THD-VB: DOUBLE
+  THD-VR: DOUBLE
+  THD-VY: DOUBLE
+  TermTemp: DOUBLE
+  VB: DOUBLE
+  VR: DOUBLE
+  VY: DOUBLE
+  INTERVAL_START_TIME: TIMESTAMP
+  circle: VARCHAR
+  division: VARCHAR
+  substation: VARCHAR
+  feeder_mask_id: VARCHAR
+  multiplying_factor: BIGINT
+validation_status: PASS
+generated_at_local: '2026-12-19T10:13:24+05:30'

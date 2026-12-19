@@ -37,3 +37,9 @@ peak demand and operator requirements.
 
 Evaluate illustrative economic scenarios.
 Actual benefits require validated forecasting results.
+
+<!-- supplementary-stage1-start -->
+## Supplementary Stage 1 update
+
+Additional methodology includes fixed-origin profile reliability, cold-start simulations, clustering feasibility, seasonal matching and coverage-qualified operational evaluation. The pooled fallback slot calculation uses minute/15.
+<!-- supplementary-stage1-end -->

@@ -9,3 +9,9 @@
 - Distinguish missing observations from recorded zero demand.
 - Preserve genuine demand peaks.
 - Follow challenge data retention requirements.
+
+<!-- supplementary-stage1-start -->
+## Supplementary Stage 1 update
+
+Supplementary feeder-level profiles, cohort membership, predictions and correction overlays are confidential local artifacts.
+<!-- supplementary-stage1-end -->

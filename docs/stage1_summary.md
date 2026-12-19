@@ -31,3 +31,9 @@ or production readiness.
 - Uncertainty calibration
 - Hierarchical forecast evaluation
 - Final submission generation
+
+<!-- supplementary-stage1-start -->
+## Supplementary Stage 1 update
+
+The eight supplementary tasks passed. The corrected B8 benchmark is 24.8848% pooled WAPE, superseding legacy scores. See stage1_supplementary_summary.md.
+<!-- supplementary-stage1-end -->

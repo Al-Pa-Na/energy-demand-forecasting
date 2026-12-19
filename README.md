@@ -61,3 +61,9 @@ remain subsequent work.
 
 Restricted challenge datasets and derived outputs are not
 intended for public distribution.
+
+<!-- supplementary-stage1-start -->
+## Supplementary Stage 1 update
+
+All eight supplementary tasks passed. Corrected B8 pooled WAPE: 24.8848%. See docs/stage1_supplementary_summary.md.
+<!-- supplementary-stage1-end -->
