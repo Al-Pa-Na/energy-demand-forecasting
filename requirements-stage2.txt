@@ -1,0 +1,15 @@
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==26.0.1
+duckdb==2.0.1
+scipy==1.18.1
+scikit-learn==1.10.0
+lightgbm==4.7.0
+catboost==1.2.10
+xgboost==3.4.1
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly==7.2.0
+streamlit==1.68.0
+openpyxl==3.1.5
+requests==2.34.2
