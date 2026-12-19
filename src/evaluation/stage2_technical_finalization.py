@@ -20,9 +20,9 @@ sys.path.insert(
     )
 )
 
-import stage2_lightgbm as base
-import stage2_objective_ablation as ablation
-import stage2_seasonal_tuning as seasonal
+import stage2_lightgbm as base  # type: ignore[import-not-found]
+import stage2_objective_ablation as ablation  # type: ignore[import-not-found]
+import stage2_seasonal_tuning as seasonal  # type: ignore[import-not-found]
 
 
 # ============================================================

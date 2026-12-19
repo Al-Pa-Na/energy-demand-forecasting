@@ -19,7 +19,7 @@ sys.path.insert(
     )
 )
 
-import stage2_lightgbm as base
+from forecasting import stage2_lightgbm as base
 
 
 # ============================================================

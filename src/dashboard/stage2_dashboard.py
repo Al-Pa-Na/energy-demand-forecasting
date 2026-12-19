@@ -15,10 +15,10 @@ sys.path.insert(
 
     0,
 
-    str(PROJECT / "src/deployment")
+    str(PROJECT / "src")
 )
 
-from stage2_release import verify_live
+from deployment.stage2_release import verify_live
 
 
 # ============================================================

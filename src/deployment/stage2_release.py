@@ -13,19 +13,13 @@ import pandas as pd
 
 PROJECT = Path(__file__).resolve().parents[2]
 
-sys.path.insert(
-    0,
-    str(PROJECT / "src/forecasting")
-)
+# Register the project root so modules can be resolved both as scripts and
+# by static analysis tools (``src`` is a namespace package).
+sys.path.insert(0, str(PROJECT))
 
-sys.path.insert(
-    0,
-    str(PROJECT / "src/evaluation")
-)
-
-import stage2_lightgbm as base
-import stage2_objective_ablation as ablation
-import stage2_joint_integration as joint
+from src.forecasting import stage2_lightgbm as base
+from src.evaluation import stage2_objective_ablation as ablation
+from src.forecasting import stage2_joint_integration as joint
 
 
 # ============================================================
